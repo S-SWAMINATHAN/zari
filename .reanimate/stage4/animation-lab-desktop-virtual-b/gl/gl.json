@@ -1,0 +1,839 @@
+{
+  "note": "static side of the GPU scene; animated values are channels in ../gl-track.json; shader sources in shaders/",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "contexts": [
+    {
+      "id": "c1",
+      "type": "webgl2",
+      "canvas": "canvas",
+      "requested": null,
+      "created": 270.19999998807907,
+      "size": [
+        300,
+        150
+      ],
+      "cssRect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixelRatio": null,
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "contextLost": false
+    },
+    {
+      "id": "c2",
+      "type": "webgl2",
+      "canvas": "canvas",
+      "requested": null,
+      "created": 270.19999998807907,
+      "size": [
+        300,
+        150
+      ],
+      "cssRect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pixelRatio": null,
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "contextLost": false
+    },
+    {
+      "id": "c3",
+      "type": "webgl2",
+      "canvas": "canvas",
+      "requested": {
+        "alpha": true,
+        "depth": true,
+        "stencil": false,
+        "antialias": true,
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "powerPreference": "high-performance",
+        "failIfMajorPerformanceCaveat": false
+      },
+      "created": 436.86666665474587,
+      "extensions": [
+        "EXT_color_buffer_float",
+        "WEBGL_clip_cull_distance",
+        "OES_texture_float_linear",
+        "EXT_color_buffer_half_float",
+        "WEBGL_multisampled_render_to_texture",
+        "WEBGL_render_shared_exponent",
+        "KHR_parallel_shader_compile"
+      ],
+      "size": [
+        1043,
+        900
+      ],
+      "cssRect": [
+        0,
+        900,
+        1043,
+        900
+      ],
+      "pixelRatio": 1,
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "high-performance",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "contextLost": false
+    },
+    {
+      "id": "c4",
+      "type": "2d",
+      "canvas": "OffscreenCanvas",
+      "requested": null,
+      "created": 436.86666665474587,
+      "size": [
+        1,
+        1
+      ]
+    }
+  ],
+  "three": {
+    "revision": "187",
+    "renderers": [
+      {
+        "kind": "WebGLRenderer",
+        "canvas": "canvas",
+        "pixelRatio": 1,
+        "size": [
+          1043,
+          900
+        ],
+        "toneMapping": 4,
+        "toneMappingExposure": 1,
+        "outputColorSpace": "srgb",
+        "clearColor": [
+          0,
+          0,
+          0
+        ],
+        "clearAlpha": 1,
+        "autoClear": true,
+        "sortObjects": true,
+        "shadowMap": {
+          "enabled": false,
+          "type": 2
+        },
+        "info": {
+          "render": {
+            "frame": 161,
+            "calls": 1,
+            "triangles": 51200,
+            "points": 0,
+            "lines": 0
+          },
+          "memory": {
+            "geometries": 1,
+            "textures": 0
+          }
+        }
+      }
+    ],
+    "scenes": [
+      {
+        "index": 0,
+        "uuid": "be92bb88-229f-4115-9f33-0e7ed6d23b7e",
+        "name": "",
+        "objects": 4,
+        "tree": [
+          {
+            "depth": 0,
+            "key": "scene",
+            "type": "Scene",
+            "visible": true,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "depth": 1,
+            "key": "AmbientLight#2",
+            "type": "AmbientLight",
+            "visible": true,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "depth": 1,
+            "key": "DirectionalLight#3",
+            "type": "DirectionalLight",
+            "visible": true,
+            "position": [
+              -3,
+              5,
+              4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "depth": 1,
+            "key": "Mesh#4",
+            "type": "Mesh",
+            "visible": true,
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              -0.12,
+              -0.18,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "geometry": {
+              "type": "PlaneGeometry",
+              "parameters": {
+                "width": 5.1,
+                "height": 6.6,
+                "widthSegments": 160,
+                "heightSegments": 160
+              },
+              "vertices": 25921,
+              "attributes": [
+                "position",
+                "normal",
+                "uv"
+              ],
+              "instances": 1
+            },
+            "material": [
+              {
+                "key": "ShaderMaterial#5",
+                "type": "ShaderMaterial",
+                "transparent": false,
+                "blending": 1,
+                "depthTest": true,
+                "depthWrite": true,
+                "side": 2,
+                "opacity": 1,
+                "uniforms": [
+                  "uTime",
+                  "uWind",
+                  "uDistortion",
+                  "uPointer",
+                  "uRoughness",
+                  "uMetallic",
+                  "uColor",
+                  "uAccent"
+                ]
+              }
+            ]
+          }
+        ],
+        "jsonBytes": 5195,
+        "file": "three/scene-0.json"
+      }
+    ]
+  },
+  "frames": 170,
+  "drawCallsPerFrame": 1,
+  "passes": [
+    {
+      "target": "c3 canvas → screen",
+      "draws": [
+        {
+          "label": "p1:ShaderMaterial TRIANGLES 153600 samples t4 [no-blend depth]",
+          "times": 1
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "p1",
+      "label": "(ShaderMaterial)",
+      "three": [
+        "three:s0/mat:ShaderMaterial#5 on Mesh#4"
+      ],
+      "ctx": "c3",
+      "links": 1,
+      "draws": 161,
+      "modes": [
+        "TRIANGLES"
+      ],
+      "maxCount": 153600,
+      "state": "no-blend depth",
+      "layout": [
+        {
+          "name": "position",
+          "index": 0,
+          "buffer": "b1",
+          "size": 3,
+          "type": "FLOAT",
+          "normalized": false,
+          "stride": 12,
+          "offset": 0
+        },
+        {
+          "name": "uv",
+          "index": 2,
+          "buffer": "b3",
+          "size": 2,
+          "type": "FLOAT",
+          "normalized": false,
+          "stride": 8,
+          "offset": 0
+        }
+      ],
+      "uniforms": [
+        {
+          "name": "modelMatrix",
+          "type": "mat4",
+          "size": 1,
+          "value": [
+            0.983844,
+            0.021432,
+            0.177742,
+            0,
+            -3.46945e-18,
+            0.992809,
+            -0.119712,
+            0,
+            -0.17903,
+            0.117778,
+            0.976768,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "projectionMatrix",
+          "type": "mat4",
+          "size": 1,
+          "value": [
+            2.50603,
+            0,
+            0,
+            0,
+            0,
+            2.90421,
+            0,
+            0,
+            0,
+            0,
+            -1.0002,
+            -1,
+            0,
+            0,
+            -0.20002,
+            0
+          ]
+        },
+        {
+          "name": "viewMatrix",
+          "type": "mat4",
+          "size": 1,
+          "value": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -7,
+            1
+          ]
+        },
+        {
+          "name": "uTime",
+          "type": "float",
+          "size": 1,
+          "value": [
+            0
+          ]
+        },
+        {
+          "name": "uWind",
+          "type": "float",
+          "size": 1,
+          "value": [
+            1
+          ]
+        },
+        {
+          "name": "uDistortion",
+          "type": "float",
+          "size": 1,
+          "value": [
+            0.72
+          ]
+        },
+        {
+          "name": "uPointer",
+          "type": "vec2",
+          "size": 1,
+          "value": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "name": "uRoughness",
+          "type": "float",
+          "size": 1,
+          "value": [
+            0.68
+          ]
+        },
+        {
+          "name": "uMetallic",
+          "type": "float",
+          "size": 1,
+          "value": [
+            0.12
+          ]
+        },
+        {
+          "name": "uColor",
+          "type": "vec3",
+          "size": 1,
+          "value": [
+            0.130136,
+            0.0137021,
+            0.0356013
+          ]
+        },
+        {
+          "name": "uAccent",
+          "type": "vec3",
+          "size": 1,
+          "value": [
+            0.658375,
+            0.439657,
+            0.144128
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "position",
+          "type": "vec3",
+          "size": 1
+        },
+        {
+          "name": "uv",
+          "type": "vec2",
+          "size": 1
+        }
+      ],
+      "files": {
+        "vs": "gl/shaders/p1-ShaderMaterial.vert",
+        "fs": "gl/shaders/p1-ShaderMaterial.frag"
+      },
+      "key": "p1:ShaderMaterial",
+      "drawsPerFrame": 1
+    }
+  ],
+  "textures": [
+    {
+      "id": "t1",
+      "w": 1,
+      "h": 1,
+      "uploads": 1,
+      "src": {
+        "kind": "data",
+        "type": "Uint8Array",
+        "bytes": 4
+      }
+    },
+    {
+      "id": "t2",
+      "w": 1,
+      "h": 1,
+      "uploads": 6,
+      "src": {
+        "kind": "data",
+        "type": "Uint8Array",
+        "bytes": 4
+      }
+    },
+    {
+      "id": "t3",
+      "w": 1,
+      "h": 1,
+      "uploads": 1,
+      "src": {
+        "kind": "data",
+        "type": "Uint8Array",
+        "bytes": 4
+      }
+    },
+    {
+      "id": "t4",
+      "w": 1,
+      "h": 1,
+      "uploads": 1,
+      "src": {
+        "kind": "data",
+        "type": "Uint8Array",
+        "bytes": 4
+      }
+    }
+  ],
+  "buffers": [
+    {
+      "id": "b1",
+      "target": "ARRAY_BUFFER",
+      "usage": "STATIC_DRAW",
+      "type": "Float32Array",
+      "bytes": 311052,
+      "uploads": 1,
+      "sample": [
+        -2.55,
+        3.3,
+        0,
+        -2.51813,
+        3.3,
+        0,
+        -2.48625,
+        3.3,
+        0,
+        -2.45438,
+        3.3,
+        0,
+        -2.4225,
+        3.3,
+        0,
+        -2.39063,
+        3.3,
+        0,
+        -2.35875,
+        3.3,
+        0,
+        -2.32687,
+        3.3,
+        0
+      ]
+    },
+    {
+      "id": "b2",
+      "target": "ARRAY_BUFFER",
+      "usage": "STATIC_DRAW",
+      "type": "Float32Array",
+      "bytes": 311052,
+      "uploads": 1,
+      "sample": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "b3",
+      "target": "ARRAY_BUFFER",
+      "usage": "STATIC_DRAW",
+      "type": "Float32Array",
+      "bytes": 207368,
+      "uploads": 1,
+      "sample": [
+        0,
+        1,
+        0.00625,
+        1,
+        0.0125,
+        1,
+        0.01875,
+        1,
+        0.025,
+        1,
+        0.03125,
+        1,
+        0.0375,
+        1,
+        0.04375,
+        1,
+        0.05,
+        1,
+        0.05625,
+        1,
+        0.0625,
+        1,
+        0.06875,
+        1
+      ]
+    },
+    {
+      "id": "b4",
+      "target": "ELEMENT_ARRAY_BUFFER",
+      "usage": "STATIC_DRAW",
+      "type": "Uint16Array",
+      "bytes": 307200,
+      "uploads": 1,
+      "sample": [
+        0,
+        161,
+        1,
+        161,
+        162,
+        1,
+        1,
+        162,
+        2,
+        162,
+        163,
+        2,
+        2,
+        163,
+        3,
+        163,
+        164,
+        3,
+        3,
+        164,
+        4,
+        164,
+        165,
+        4
+      ]
+    }
+  ],
+  "framebuffers": [
+    {
+      "id": "f1",
+      "color": null
+    },
+    {
+      "id": "f2",
+      "color": null
+    },
+    {
+      "id": "f3",
+      "color": null
+    }
+  ],
+  "constants": {
+    "p1:ShaderMaterial.projectionMatrix[0]": 2.50603,
+    "p1:ShaderMaterial.projectionMatrix[1]": 0,
+    "p1:ShaderMaterial.projectionMatrix[2]": 0,
+    "p1:ShaderMaterial.projectionMatrix[3]": 0,
+    "p1:ShaderMaterial.projectionMatrix[4]": 0,
+    "p1:ShaderMaterial.projectionMatrix[5]": 2.90421,
+    "p1:ShaderMaterial.projectionMatrix[6]": 0,
+    "p1:ShaderMaterial.projectionMatrix[7]": 0,
+    "p1:ShaderMaterial.projectionMatrix[8]": 0,
+    "p1:ShaderMaterial.projectionMatrix[9]": 0,
+    "p1:ShaderMaterial.projectionMatrix[10]": -1.0002,
+    "p1:ShaderMaterial.projectionMatrix[11]": -1,
+    "p1:ShaderMaterial.projectionMatrix[12]": 0,
+    "p1:ShaderMaterial.projectionMatrix[13]": 0,
+    "p1:ShaderMaterial.projectionMatrix[14]": -0.20002,
+    "p1:ShaderMaterial.projectionMatrix[15]": 0,
+    "p1:ShaderMaterial.viewMatrix[0]": 1,
+    "p1:ShaderMaterial.viewMatrix[1]": 0,
+    "p1:ShaderMaterial.viewMatrix[2]": 0,
+    "p1:ShaderMaterial.viewMatrix[3]": 0,
+    "p1:ShaderMaterial.viewMatrix[4]": 0,
+    "p1:ShaderMaterial.viewMatrix[5]": 1,
+    "p1:ShaderMaterial.viewMatrix[6]": 0,
+    "p1:ShaderMaterial.viewMatrix[7]": 0,
+    "p1:ShaderMaterial.viewMatrix[8]": 0,
+    "p1:ShaderMaterial.viewMatrix[9]": 0,
+    "p1:ShaderMaterial.viewMatrix[10]": 1,
+    "p1:ShaderMaterial.viewMatrix[11]": 0,
+    "p1:ShaderMaterial.viewMatrix[12]": 0,
+    "p1:ShaderMaterial.viewMatrix[13]": 0,
+    "p1:ShaderMaterial.viewMatrix[14]": -7,
+    "p1:ShaderMaterial.viewMatrix[15]": 1,
+    "p1:ShaderMaterial.uTime": 0,
+    "p1:ShaderMaterial.uWind": 1,
+    "p1:ShaderMaterial.uDistortion": 0.72,
+    "p1:ShaderMaterial.uPointer.x": 0.5,
+    "p1:ShaderMaterial.uPointer.y": 0.5,
+    "p1:ShaderMaterial.uRoughness": 0.68,
+    "p1:ShaderMaterial.uMetallic": 0.12,
+    "p1:ShaderMaterial.uColor.x": 0.130136,
+    "p1:ShaderMaterial.uColor.y": 0.0137021,
+    "p1:ShaderMaterial.uColor.z": 0.0356013,
+    "p1:ShaderMaterial.uAccent.x": 0.658375,
+    "p1:ShaderMaterial.uAccent.y": 0.439657,
+    "p1:ShaderMaterial.uAccent.z": 0.144128,
+    "p1:ShaderMaterial.modelMatrix[0]": 0.983844,
+    "p1:ShaderMaterial.modelMatrix[1]": 0.021432,
+    "p1:ShaderMaterial.modelMatrix[2]": 0.177742,
+    "p1:ShaderMaterial.modelMatrix[3]": 0,
+    "p1:ShaderMaterial.modelMatrix[4]": -3.46945e-18,
+    "p1:ShaderMaterial.modelMatrix[5]": 0.992809,
+    "p1:ShaderMaterial.modelMatrix[6]": -0.119712,
+    "p1:ShaderMaterial.modelMatrix[7]": 0,
+    "p1:ShaderMaterial.modelMatrix[8]": -0.17903,
+    "p1:ShaderMaterial.modelMatrix[9]": 0.117778,
+    "p1:ShaderMaterial.modelMatrix[10]": 0.976768,
+    "p1:ShaderMaterial.modelMatrix[11]": 0,
+    "p1:ShaderMaterial.modelMatrix[12]": 0,
+    "p1:ShaderMaterial.modelMatrix[13]": 0,
+    "p1:ShaderMaterial.modelMatrix[14]": 0,
+    "p1:ShaderMaterial.modelMatrix[15]": 1,
+    "three:s0/cam:PerspectiveCamera#1.position.x": 0,
+    "three:s0/cam:PerspectiveCamera#1.position.y": 0,
+    "three:s0/cam:PerspectiveCamera#1.position.z": 7,
+    "three:s0/cam:PerspectiveCamera#1.rotation.x": 0,
+    "three:s0/cam:PerspectiveCamera#1.rotation.y": 0,
+    "three:s0/cam:PerspectiveCamera#1.rotation.z": 0,
+    "three:s0/cam:PerspectiveCamera#1.scale.x": 1,
+    "three:s0/cam:PerspectiveCamera#1.scale.y": 1,
+    "three:s0/cam:PerspectiveCamera#1.scale.z": 1,
+    "three:s0/cam:PerspectiveCamera#1.visible": 1,
+    "three:s0/cam:PerspectiveCamera#1.fov": 38,
+    "three:s0/cam:PerspectiveCamera#1.zoom": 1,
+    "three:s0/cam:PerspectiveCamera#1.near": 0.1,
+    "three:s0/cam:PerspectiveCamera#1.far": 1000,
+    "three:s0/AmbientLight#2.position.x": 0,
+    "three:s0/AmbientLight#2.position.y": 0,
+    "three:s0/AmbientLight#2.position.z": 0,
+    "three:s0/AmbientLight#2.rotation.x": 0,
+    "three:s0/AmbientLight#2.rotation.y": 0,
+    "three:s0/AmbientLight#2.rotation.z": 0,
+    "three:s0/AmbientLight#2.scale.x": 1,
+    "three:s0/AmbientLight#2.scale.y": 1,
+    "three:s0/AmbientLight#2.scale.z": 1,
+    "three:s0/AmbientLight#2.visible": 1,
+    "three:s0/DirectionalLight#3.position.x": -3,
+    "three:s0/DirectionalLight#3.position.y": 5,
+    "three:s0/DirectionalLight#3.position.z": 4,
+    "three:s0/DirectionalLight#3.rotation.x": 0,
+    "three:s0/DirectionalLight#3.rotation.y": 0,
+    "three:s0/DirectionalLight#3.rotation.z": 0,
+    "three:s0/DirectionalLight#3.scale.x": 1,
+    "three:s0/DirectionalLight#3.scale.y": 1,
+    "three:s0/DirectionalLight#3.scale.z": 1,
+    "three:s0/DirectionalLight#3.visible": 1,
+    "three:s0/Mesh#4.position.x": 0,
+    "three:s0/Mesh#4.position.y": 0,
+    "three:s0/Mesh#4.position.z": 0,
+    "three:s0/Mesh#4.rotation.x": -0.12,
+    "three:s0/Mesh#4.rotation.y": -0.18,
+    "three:s0/Mesh#4.rotation.z": 0,
+    "three:s0/Mesh#4.scale.x": 1,
+    "three:s0/Mesh#4.scale.y": 1,
+    "three:s0/Mesh#4.scale.z": 1,
+    "three:s0/Mesh#4.visible": 1,
+    "three:s0/mat:ShaderMaterial#5.opacity": 1,
+    "three:s0/mat:ShaderMaterial#5.uTime": 0,
+    "three:s0/mat:ShaderMaterial#5.uWind": 1,
+    "three:s0/mat:ShaderMaterial#5.uDistortion": 0.72,
+    "three:s0/mat:ShaderMaterial#5.uPointer.x": 0.5,
+    "three:s0/mat:ShaderMaterial#5.uPointer.y": 0.5,
+    "three:s0/mat:ShaderMaterial#5.uRoughness": 0.68,
+    "three:s0/mat:ShaderMaterial#5.uMetallic": 0.12,
+    "three:s0/mat:ShaderMaterial#5.uColor.r": 0.130136,
+    "three:s0/mat:ShaderMaterial#5.uColor.g": 0.0137021,
+    "three:s0/mat:ShaderMaterial#5.uColor.b": 0.0356013,
+    "three:s0/mat:ShaderMaterial#5.uAccent.r": 0.658375,
+    "three:s0/mat:ShaderMaterial#5.uAccent.g": 0.439657,
+    "three:s0/mat:ShaderMaterial#5.uAccent.b": 0.144128
+  }
+}

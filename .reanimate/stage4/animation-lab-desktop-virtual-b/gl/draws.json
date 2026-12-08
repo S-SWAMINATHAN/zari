@@ -1,0 +1,5837 @@
+{
+  "note": "per frame: every draw call (p program, m primitive, n vertices, i instances, fb target framebuffer, tx bound textures by unit, st state), clears, three.js render calls",
+  "frames": [
+    {
+      "t": -1033.3,
+      "draws": []
+    },
+    {
+      "t": -1016.7,
+      "draws": []
+    },
+    {
+      "t": -1000,
+      "draws": []
+    },
+    {
+      "t": -983.3,
+      "draws": []
+    },
+    {
+      "t": -966.7,
+      "draws": []
+    },
+    {
+      "t": -950,
+      "draws": []
+    },
+    {
+      "t": -933.3,
+      "draws": []
+    },
+    {
+      "t": -916.7,
+      "draws": []
+    },
+    {
+      "t": -900,
+      "draws": []
+    },
+    {
+      "t": -883.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -866.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -850,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -833.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -816.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -800,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -783.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -766.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -750,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -733.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -716.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -700,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -683.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -666.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -650,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -633.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -616.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -600,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -583.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -566.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -550,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -533.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -516.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -500,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -483.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -466.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -450,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -433.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -416.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -400,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -383.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -366.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -350,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -333.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -316.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -300,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -283.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -266.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -250,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -233.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -216.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -200,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -183.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -166.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -150,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -133.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -116.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -100,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -83.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -66.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -50,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -33.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": -16.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 0,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 16.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 33.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 50,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 66.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 83.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 100,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 116.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 133.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 150,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 166.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 183.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 200,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 216.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 233.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 250,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 266.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 283.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 300,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 316.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 333.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 350,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 366.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 383.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 400,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 416.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 433.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 450,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 466.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 483.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 500,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 516.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 533.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 550,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 566.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 583.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 600,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 616.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 633.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 650,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 666.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 683.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 700,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 716.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 733.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 750,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 766.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 783.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 800,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 816.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 833.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 850,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 866.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 883.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 900,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 916.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 933.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 950,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 966.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 983.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1000,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1016.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1033.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1050,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1066.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1083.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1100,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1116.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1133.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1150,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1166.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1183.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1200,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1216.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1233.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1250,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1266.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1283.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1300,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1316.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1333.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1350,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1366.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1383.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1400,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1416.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1433.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1450,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1466.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1483.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1500,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1516.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1533.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1550,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1566.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1583.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1600,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1616.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1633.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1650,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1666.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1683.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1700,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1716.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1733.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1750,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1766.7,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    },
+    {
+      "t": 1783.3,
+      "draws": [
+        {
+          "c": "c3",
+          "p": "p1",
+          "m": "TRIANGLES",
+          "n": 153600,
+          "fb": 0,
+          "tx": [
+            "t4"
+          ],
+          "st": "no-blend depth",
+          "vp": "0,0,1043,900"
+        }
+      ],
+      "clears": [
+        {
+          "fb": 0,
+          "color": [
+            0.0823574,
+            0.0627492,
+            0.0588276,
+            1
+          ]
+        }
+      ],
+      "three": [
+        {
+          "engine": "three",
+          "s": 0,
+          "cam": "PerspectiveCamera#1",
+          "rt": 0
+        }
+      ]
+    }
+  ]
+}

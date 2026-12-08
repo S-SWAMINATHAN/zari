@@ -1,0 +1,28 @@
+{
+  "url": "http://127.0.0.1:3000/",
+  "out": "D:\\GOD\\Zari Web App\\.reanimate\\stage4\\homepage-desktop-real",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "scale": 1,
+  "fps": 30,
+  "rate": 1,
+  "trigger": "click",
+  "target": ".zari-arrow-right",
+  "duration": 1800,
+  "preRoll": 250,
+  "waitBefore": 800,
+  "track": [
+    ".zari-word",
+    ".zari-garment-wrap",
+    ".zari-fabric",
+    ".zari-slide"
+  ],
+  "clock": "real",
+  "seed": null,
+  "gpu": "software",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "gl": false,
+  "capturedAt": "2026-12-05T13:42:11.075Z"
+}

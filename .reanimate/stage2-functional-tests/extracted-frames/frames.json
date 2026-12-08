@@ -1,0 +1,12 @@
+{
+  "input": "D:\\GOD\\Zari Web App\\.reanimate\\stage2-functional-tests\\real-capture\\video.webm",
+  "durationS": 3.48,
+  "width": 640,
+  "height": 360,
+  "sourceFps": 25,
+  "fps": 15,
+  "count": 27,
+  "start": 0,
+  "end": 1.8,
+  "note": "frame i (1-based file name) is at t = start + (i-1)/fps seconds of the source"
+}

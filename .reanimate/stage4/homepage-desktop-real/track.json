@@ -1,0 +1,2800 @@
+{
+  "selectors": [
+    ".zari-word",
+    ".zari-garment-wrap",
+    ".zari-fabric",
+    ".zari-slide"
+  ],
+  "playbackRate": 1,
+  "note": "t in ms of reference time, 0 = trigger; negative samples are before it",
+  "samples": [
+    {
+      "t": -1348.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.16,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -1240.4,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.19,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -1214,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.19,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -896.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.26,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -834.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.58,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -770.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.71,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -700.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.85,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -619.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 232.99,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -542,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 233.21,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -361.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -8.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.75,
+          "transform": "matrix(1, 0, 0, 1, -728.523, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 712.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.75,
+          "transform": "matrix(1, 0, 0, 1, -7.19531, 0)"
+        },
+        ".zari-fabric": {
+          "x": 1067.16,
+          "y": 233.4,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.75,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 792, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -343.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -217.93,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.841,
+          "transform": "matrix(1, 0, 0, 1, -937.929, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 658.21,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.813,
+          "transform": "matrix(1, 0, 0, 1, -61.7862, 0)"
+        },
+        ".zari-fabric": {
+          "x": 897.81,
+          "y": 233.8,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.803,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 622.653, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -264.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -235.08,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.848,
+          "transform": "matrix(1, 0, 0, 1, -955.083, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 651.24,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.821,
+          "transform": "matrix(1, 0, 0, 1, -68.763, 0)"
+        },
+        ".zari-fabric": {
+          "x": 871.57,
+          "y": 234.1,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.812,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 596.406, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -256.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -309.41,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.881,
+          "transform": "matrix(1, 0, 0, 1, -1029.41, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 620.84,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.856,
+          "transform": "matrix(1, 0, 0, 1, -99.1622, 0)"
+        },
+        ".zari-fabric": {
+          "x": 757.01,
+          "y": 234.16,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.848,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 481.853, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -183,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -316.44,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.884,
+          "transform": "matrix(1, 0, 0, 1, -1036.44, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 617.95,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.86,
+          "transform": "matrix(1, 0, 0, 1, -102.055, 0)"
+        },
+        ".zari-fabric": {
+          "x": 746.1,
+          "y": 234.41,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.851,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 470.933, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -111.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -377.16,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.91,
+          "transform": "matrix(1, 0, 0, 1, -1097.16, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 592.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.889,
+          "transform": "matrix(1, 0, 0, 1, -127.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 651.02,
+          "y": 234.76,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.881,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 375.858, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": -40.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -428.77,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.932,
+          "transform": "matrix(1, 0, 0, 1, -1148.77, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 571.15,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.914,
+          "transform": "matrix(1, 0, 0, 1, -148.853, 0)"
+        },
+        ".zari-fabric": {
+          "x": 568.79,
+          "y": 235.04,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.907,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 293.631, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 46.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -473.01,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.952,
+          "transform": "matrix(1, 0, 0, 1, -1193.01, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 552.25,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.936,
+          "transform": "matrix(1, 0, 0, 1, -167.746, 0)"
+        },
+        ".zari-fabric": {
+          "x": 496.7,
+          "y": 235.33,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.93,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 221.541, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 98.9,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -516.19,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.97,
+          "transform": "matrix(1, 0, 0, 1, -1236.19, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 533.31,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.958,
+          "transform": "matrix(1, 0, 0, 1, -186.689, 0)"
+        },
+        ".zari-fabric": {
+          "x": 423.88,
+          "y": 235.65,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.953,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 148.72, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 165.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -537.56,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.98,
+          "transform": "matrix(1, 0, 0, 1, -1257.56, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 523.6,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.969,
+          "transform": "matrix(1, 0, 0, 1, -196.398, 0)"
+        },
+        ".zari-fabric": {
+          "x": 386.21,
+          "y": 235.97,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.965,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 111.045, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 227.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -558.58,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.989,
+          "transform": "matrix(1, 0, 0, 1, -1278.58, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 513.6,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.981,
+          "transform": "matrix(1, 0, 0, 1, -206.395, 0)"
+        },
+        ".zari-fabric": {
+          "x": 346.97,
+          "y": 236.32,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.977,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 71.809, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 298.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -572.87,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.995,
+          "transform": "matrix(1, 0, 0, 1, -1292.87, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 506.23,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.989,
+          "transform": "matrix(1, 0, 0, 1, -213.77, 0)"
+        },
+        ".zari-fabric": {
+          "x": 317.46,
+          "y": 236.66,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.987,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 42.3026, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 372.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -582.13,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 0.999,
+          "transform": "matrix(1, 0, 0, 1, -1302.13, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 500.52,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.996,
+          "transform": "matrix(1, 0, 0, 1, -219.482, 0)"
+        },
+        ".zari-fabric": {
+          "x": 293.78,
+          "y": 237.1,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.994,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 18.6208, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 440.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 497.32,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 0.999,
+          "transform": "matrix(1, 0, 0, 1, -222.679, 0)"
+        },
+        ".zari-fabric": {
+          "x": 279.17,
+          "y": 237.47,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 0.999,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 4.005, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 506.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 237.83,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 572.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 238.21,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 637.3,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 238.6,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 766,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 239.26,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 829.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 239.63,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 890,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 240.01,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 950.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 240.3,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1012.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 240.68,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1204.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 241.76,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1261.8,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.01,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1324.3,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.35,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1341.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.43,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1358.3,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.51,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1382.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.6,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1394.3,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.68,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1468,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 242.99,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1528.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": -584.52,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1304.52, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 496.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -223.195, 0)"
+        },
+        ".zari-fabric": {
+          "x": 275.16,
+          "y": 243.29,
+          "w": 163.68,
+          "h": 163.68,
+          "opacity": 1,
+          "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 1608.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 718.5,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1.50127, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 718.5,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1.50127, 0)"
+        },
+        ".zari-fabric": {
+          "x": 286.5,
+          "y": 256.48,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -1.50127, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 0.744679% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 1679.9,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 717.43,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -2.56742, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 717.43,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -2.56742, 0)"
+        },
+        ".zari-fabric": {
+          "x": 285.43,
+          "y": 256.75,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -2.56742, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 1.27352% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 1753,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 714.91,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -5.08873, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 714.91,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -5.08873, 0)"
+        },
+        ".zari-fabric": {
+          "x": 282.91,
+          "y": 257.06,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -5.08873, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 2.52417% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 1822,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 709.77,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -10.2263, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 709.77,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -10.2263, 0)"
+        },
+        ".zari-fabric": {
+          "x": 277.77,
+          "y": 257.3,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -10.2263, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 5.07257% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 1891.4,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 703.93,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -16.0664, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 703.93,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -16.0664, 0)"
+        },
+        ".zari-fabric": {
+          "x": 271.93,
+          "y": 257.52,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -16.0664, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 7.96944% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 1960.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 696.11,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -23.8892, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 696.11,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -23.8892, 0)"
+        },
+        ".zari-fabric": {
+          "x": 264.11,
+          "y": 257.72,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -23.8892, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 11.8498% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2027,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 681.95,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -38.0465, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 681.95,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -38.0465, 0)"
+        },
+        ".zari-fabric": {
+          "x": 249.95,
+          "y": 257.91,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -38.0465, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 18.8723% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2099.4,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 613.01,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -106.991, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 613.01,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -106.991, 0)"
+        },
+        ".zari-fabric": {
+          "x": 181.01,
+          "y": 258.09,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -106.991, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 53.0707% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2163.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 547.57,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -172.435, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 547.57,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -172.435, 0)"
+        },
+        ".zari-fabric": {
+          "x": 115.57,
+          "y": 258.25,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -172.435, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 85.5331% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2221.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 537.06,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -182.937, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 537.06,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -182.937, 0)"
+        },
+        ".zari-fabric": {
+          "x": 105.06,
+          "y": 258.39,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -182.937, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 90.7424% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2283.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 530.8,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -189.201, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 530.8,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -189.201, 0)"
+        },
+        ".zari-fabric": {
+          "x": 98.8,
+          "y": 258.48,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -189.201, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 93.8498% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2343.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 527.42,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -192.583, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 527.42,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -192.583, 0)"
+        },
+        ".zari-fabric": {
+          "x": 95.42,
+          "y": 258.59,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -192.583, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 95.5271% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2400.9,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 524.38,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -195.617, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 524.38,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -195.617, 0)"
+        },
+        ".zari-fabric": {
+          "x": 92.38,
+          "y": 258.67,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -195.617, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 97.0323% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2453.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 521.15,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -198.852, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 521.15,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -198.852, 0)"
+        },
+        ".zari-fabric": {
+          "x": 89.15,
+          "y": 258.77,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -198.852, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 1,
+          "transform": "none",
+          "clipPath": "inset(0px 98.6369% 0px 0px)"
+        }
+      }
+    },
+    {
+      "t": 2511.8,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.81,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2563.3,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.88,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2616.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.91,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2627.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.92,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2638.9,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.94,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2659.8,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.94,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2670.7,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.95,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2688.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.95,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2708.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.97,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2720.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.97,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2737.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.98,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2753.2,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.98,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2776.9,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.98,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2810.4,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.98,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2839.6,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 259,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 2937.8,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.98,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 3036.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.94,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 3151.5,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.86,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    },
+    {
+      "t": 3221.1,
+      "scrollY": 0,
+      "els": {
+        ".zari-word": {
+          "x": 518.4,
+          "y": 180.89,
+          "w": 2609.05,
+          "h": 329.3,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-garment-wrap": {
+          "x": 518.4,
+          "y": 193.2,
+          "w": 446.39,
+          "h": 660,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-fabric": {
+          "x": 86.4,
+          "y": 258.77,
+          "w": 138,
+          "h": 138,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -201.6, 0)"
+        },
+        ".zari-slide": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "opacity": 0,
+          "transform": "none"
+        }
+      }
+    }
+  ]
+}

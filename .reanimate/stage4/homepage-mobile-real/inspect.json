@@ -1,0 +1,2518 @@
+{
+  "url": "http://127.0.0.1:3000/",
+  "title": "ZARI — Elegance in Every Thread",
+  "viewport": [
+    390,
+    844
+  ],
+  "scrollY": 0,
+  "devicePixelRatio": 1,
+  "libs": [],
+  "fonts": [
+    "Inter 100 900 normal",
+    "Cormorant Garamond 400 normal",
+    "Cormorant Garamond 600 normal",
+    "__nextjs-Geist 400 600 normal"
+  ],
+  "canvases": [],
+  "target": null,
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-left",
+      "timing": {
+        "delay": 0,
+        "direction": "alternate",
+        "duration": 4200,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-right",
+      "timing": {
+        "delay": -1600,
+        "direction": "alternate",
+        "duration": 4800,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-low",
+      "timing": {
+        "delay": -800,
+        "direction": "alternate",
+        "duration": 3600,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-left",
+      "timing": {
+        "delay": 0,
+        "direction": "alternate",
+        "duration": 4200,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-right",
+      "timing": {
+        "delay": -1600,
+        "direction": "alternate",
+        "duration": 4800,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-low",
+      "timing": {
+        "delay": -800,
+        "direction": "alternate",
+        "duration": 3600,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-left",
+      "timing": {
+        "delay": 0,
+        "direction": "alternate",
+        "duration": 4200,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-right",
+      "timing": {
+        "delay": -1600,
+        "direction": "alternate",
+        "duration": 4800,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-low",
+      "timing": {
+        "delay": -800,
+        "direction": "alternate",
+        "duration": 3600,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-left",
+      "timing": {
+        "delay": 0,
+        "direction": "alternate",
+        "duration": 4200,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-right",
+      "timing": {
+        "delay": -1600,
+        "direction": "alternate",
+        "duration": 4800,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fabric-bob",
+      "target": "div.zari-fabric.zari-fabric-low",
+      "timing": {
+        "delay": -800,
+        "direction": "alternate",
+        "duration": 3600,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "ease-in-out",
+          "marginTop": "-7px"
+        },
+        {
+          "offset": 1,
+          "easing": "ease-in-out",
+          "marginTop": "7px"
+        }
+      ],
+      "playState": "running",
+      "currentTime": 4133.266,
+      "timeline": "DocumentTimeline"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "fabric-bob",
+      "css": "@keyframes fabric-bob { \n  0% { margin-top: -7px; }\n  100% { margin-top: 7px; }\n}"
+    }
+  ],
+  "nodes": [
+    {
+      "el": "body.min-h-full.flex.flex-col",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(101, 31, 53)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden auto",
+        "display": "flex"
+      }
+    },
+    {
+      "el": "main.zari-stage",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(135, 146, 122)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden",
+        "position": "relative",
+        "display": "block"
+      }
+    },
+    {
+      "el": "nav.zari-nav",
+      "rect": [
+        20,
+        16,
+        350,
+        25
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "position": "absolute",
+        "display": "flex"
+      }
+    },
+    {
+      "el": "a.zari-wordmark",
+      "rect": [
+        20,
+        12,
+        72,
+        34
+      ],
+      "text": "ZARI",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "34px",
+        "font-weight": "600",
+        "line-height": "34px",
+        "letter-spacing": "-1.87px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-tabs",
+      "rect": [
+        29,
+        60,
+        333,
+        21
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -166.391, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "position": "absolute",
+        "display": "flex",
+        "gap": "22px"
+      }
+    },
+    {
+      "el": "button",
+      "rect": [
+        29,
+        60,
+        50,
+        21
+      ],
+      "text": "Festive",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "position": "relative",
+        "display": "block",
+        "padding": "3px 0px"
+      }
+    },
+    {
+      "el": "button.active",
+      "rect": [
+        101,
+        60,
+        98,
+        21
+      ],
+      "text": "Fabric Stories",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "position": "relative",
+        "display": "block",
+        "padding": "3px 0px"
+      }
+    },
+    {
+      "el": "button",
+      "rect": [
+        221,
+        60,
+        63,
+        21
+      ],
+      "text": "Timeless",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "position": "relative",
+        "display": "block",
+        "padding": "3px 0px"
+      }
+    },
+    {
+      "el": "button",
+      "rect": [
+        306,
+        60,
+        55,
+        21
+      ],
+      "text": "Modern",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "position": "relative",
+        "display": "block",
+        "padding": "3px 0px"
+      }
+    },
+    {
+      "el": "div.zari-account",
+      "rect": [
+        309,
+        19,
+        61,
+        20
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "22.5px",
+        "display": "flex",
+        "gap": "10px"
+      }
+    },
+    {
+      "el": "a",
+      "rect": [
+        309,
+        19,
+        61,
+        20
+      ],
+      "text": "Instagram",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "13px",
+        "font-weight": "400",
+        "line-height": "19.5px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-slide",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "opacity": "0",
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(101, 31, 53)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-word",
+      "rect": [
+        140,
+        270,
+        640,
+        81
+      ],
+      "text": "Royal Burgundy",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "will-change": "transform",
+        "color": "rgba(255, 255, 255, 0.96)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "109.2px",
+        "font-weight": "600",
+        "line-height": "80.808px",
+        "letter-spacing": "-3.822px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-main",
+      "rect": [
+        140,
+        654,
+        86,
+        30
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-left",
+      "rect": [
+        35,
+        609,
+        170,
+        24
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-garment-wrap",
+      "rect": [
+        140,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "drop-shadow(rgba(43, 20, 20, 0.24) 0px 28px 22px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "svg.garment-svg",
+      "rect": [
+        140,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "ellipse",
+      "rect": [
+        195,
+        587,
+        173,
+        22
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.19",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "url(\"#shadow-burgundy\")",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        193,
+        252,
+        176,
+        345
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        221,
+        278,
+        120,
+        73
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.42",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        273,
+        252,
+        15,
+        70
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.9",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        217,
+        340,
+        127,
+        257
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.55",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        275,
+        322,
+        6,
+        265
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.72",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        236,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        310,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        277,
+        308,
+        7,
+        7
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        278,
+        348,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        278,
+        387,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        278,
+        426,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        278,
+        465,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        159,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        349,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-left",
+      "rect": [
+        -23,
+        269,
+        138,
+        138
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "animation": "4.2s ease-in-out infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        -6,
+        286,
+        103,
+        103
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-right",
+      "rect": [
+        196,
+        234,
+        112,
+        112
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "animation": "4.8s ease-in-out -1.6s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        210,
+        248,
+        84,
+        84
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-low",
+      "rect": [
+        197,
+        541,
+        92,
+        92
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -54.6, 0)",
+        "animation": "3.6s ease-in-out -0.8s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        208,
+        553,
+        68,
+        68
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-caption",
+      "rect": [
+        101,
+        690,
+        188,
+        53
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -94.2032, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "position": "absolute",
+        "display": "flex"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        101,
+        690,
+        188,
+        30
+      ],
+      "text": "Royal Burgundy",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "30px",
+        "font-weight": "400",
+        "line-height": "30px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        117,
+        728,
+        155,
+        15
+      ],
+      "text": "Udumalpet, Tamil Nadu",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "10px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "letter-spacing": "1.2px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-slide.is-active",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(135, 146, 122)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-word",
+      "rect": [
+        -29,
+        270,
+        447,
+        81
+      ],
+      "text": "Sage Green",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -223.539, 0)",
+        "will-change": "transform",
+        "color": "rgba(255, 255, 255, 0.96)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "109.2px",
+        "font-weight": "600",
+        "line-height": "80.808px",
+        "letter-spacing": "-3.822px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-main",
+      "rect": [
+        152,
+        654,
+        86,
+        30
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -42.8984, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-left",
+      "rect": [
+        90,
+        609,
+        170,
+        24
+      ],
+      "text": "",
+      "style": {
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-garment-wrap",
+      "rect": [
+        55,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -140.398, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "drop-shadow(rgba(43, 20, 20, 0.24) 0px 28px 22px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "svg.garment-svg",
+      "rect": [
+        55,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "ellipse",
+      "rect": [
+        110,
+        587,
+        173,
+        22
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.19",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "url(\"#shadow-sage\")",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        107,
+        252,
+        176,
+        345
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        135,
+        278,
+        120,
+        73
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.42",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        188,
+        252,
+        15,
+        70
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.9",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        132,
+        340,
+        127,
+        257
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.55",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        189,
+        322,
+        6,
+        265
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.72",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        150,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        224,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        191,
+        308,
+        7,
+        7
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        192,
+        348,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        192,
+        387,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        192,
+        426,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        192,
+        465,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        74,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        263,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-left",
+      "rect": [
+        18,
+        256,
+        164,
+        164
+      ],
+      "style": {
+        "transform": "matrix(0.978148, -0.207912, 0.207912, 0.978148, 0, 0)",
+        "animation": "4.2s ease-in-out infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        57,
+        294,
+        87,
+        87
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-right",
+      "rect": [
+        236,
+        219,
+        141,
+        141
+      ],
+      "style": {
+        "transform": "matrix(0.951057, 0.309017, -0.309017, 0.951057, 0, 0)",
+        "animation": "4.8s ease-in-out -1.6s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        259,
+        242,
+        96,
+        96
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-low",
+      "rect": [
+        237,
+        527,
+        120,
+        120
+      ],
+      "style": {
+        "transform": "matrix(0.927184, -0.374607, 0.374607, 0.927184, 0, 0)",
+        "animation": "3.6s ease-in-out -0.8s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        264,
+        554,
+        67,
+        67
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-caption",
+      "rect": [
+        118,
+        690,
+        155,
+        53
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -77.4453, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "position": "absolute",
+        "display": "flex"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        129,
+        690,
+        131,
+        30
+      ],
+      "text": "Sage Green",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "30px",
+        "font-weight": "400",
+        "line-height": "30px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        118,
+        728,
+        155,
+        15
+      ],
+      "text": "Udumalpet, Tamil Nadu",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "10px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "letter-spacing": "1.2px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-slide",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "opacity": "0",
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(200, 183, 142)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-word",
+      "rect": [
+        -20,
+        270,
+        430,
+        81
+      ],
+      "text": "Ivory Gold",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -215.016, 0)",
+        "will-change": "transform",
+        "color": "rgba(255, 255, 255, 0.96)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "109.2px",
+        "font-weight": "600",
+        "line-height": "80.808px",
+        "letter-spacing": "-3.822px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-main",
+      "rect": [
+        152,
+        654,
+        86,
+        30
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -42.8984, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-left",
+      "rect": [
+        90,
+        609,
+        170,
+        24
+      ],
+      "text": "",
+      "style": {
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-garment-wrap",
+      "rect": [
+        195,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "drop-shadow(rgba(43, 20, 20, 0.24) 0px 28px 22px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "svg.garment-svg",
+      "rect": [
+        195,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "ellipse",
+      "rect": [
+        250,
+        587,
+        173,
+        22
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.19",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "url(\"#shadow-ivory\")",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        247,
+        252,
+        176,
+        345
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        276,
+        278,
+        120,
+        73
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.42",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        328,
+        252,
+        15,
+        70
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.9",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        272,
+        340,
+        127,
+        257
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.55",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        329,
+        322,
+        6,
+        265
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.72",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        290,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        365,
+        345,
+        16,
+        232
+      ],
+      "text": "",
+      "style": {
+        "opacity": "0.18",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        332,
+        308,
+        7,
+        7
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        332,
+        348,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        332,
+        387,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        332,
+        426,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "circle",
+      "rect": [
+        332,
+        465,
+        6,
+        6
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        214,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "path",
+      "rect": [
+        404,
+        317,
+        53,
+        115
+      ],
+      "text": "",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "inline"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-left",
+      "rect": [
+        18,
+        256,
+        164,
+        164
+      ],
+      "style": {
+        "transform": "matrix(0.978148, -0.20791, 0.20791, 0.978148, 0, 0)",
+        "animation": "4.2s ease-in-out infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        57,
+        294,
+        87,
+        87
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-right",
+      "rect": [
+        236,
+        219,
+        141,
+        141
+      ],
+      "style": {
+        "transform": "matrix(0.951056, 0.309019, -0.309019, 0.951056, 0, 0)",
+        "animation": "4.8s ease-in-out -1.6s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        259,
+        242,
+        96,
+        96
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-fabric.zari-fabric-low",
+      "rect": [
+        237,
+        527,
+        120,
+        120
+      ],
+      "style": {
+        "transform": "matrix(0.927182, -0.374611, 0.374611, 0.927182, 0, 0)",
+        "animation": "3.6s ease-in-out -0.8s infinite alternate fabric-bob",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.22) 0px, rgba(255, 255, 255, 0.22) 5px, rgba(0, 0, 0, 0) 5px, rgba(0, 0, 0, 0) 12px), linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.04))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "box-shadow": "rgba(255, 255, 255, 0.16) 8px 8px 20px 0px inset, rgba(42, 20, 20, 0.14) 0px 18px 35px 0px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        264,
+        554,
+        67,
+        67
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "48% 52% 44% 56%",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-caption",
+      "rect": [
+        118,
+        690,
+        155,
+        53
+      ],
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -77.4453, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "position": "absolute",
+        "display": "flex"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        131,
+        690,
+        127,
+        30
+      ],
+      "text": "Ivory Gold",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "30px",
+        "font-weight": "400",
+        "line-height": "30px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "span",
+      "rect": [
+        118,
+        728,
+        155,
+        15
+      ],
+      "text": "Udumalpet, Tamil Nadu",
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "10px",
+        "font-weight": "400",
+        "line-height": "15px",
+        "letter-spacing": "1.2px",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-slide",
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "style": {
+        "opacity": "0",
+        "color": "rgb(255, 255, 255)",
+        "background-color": "rgb(23, 97, 87)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "overflow": "hidden",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-word",
+      "rect": [
+        -99,
+        270,
+        587,
+        81
+      ],
+      "text": "Peacock Green",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -293.695, 0)",
+        "will-change": "transform",
+        "color": "rgba(255, 255, 255, 0.96)",
+        "font-family": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+        "font-size": "109.2px",
+        "font-weight": "600",
+        "line-height": "80.808px",
+        "letter-spacing": "-3.822px",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-main",
+      "rect": [
+        152,
+        654,
+        86,
+        30
+      ],
+      "text": "",
+      "style": {
+        "transform": "matrix(1, 0, 0, 1, -42.8984, 0)",
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-shadow.zari-shadow-left",
+      "rect": [
+        90,
+        609,
+        170,
+        24
+      ],
+      "text": "",
+      "style": {
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "background-image": "radial-gradient(closest-side, rgba(34, 20, 18, 0.28), rgba(0, 0, 0, 0))",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "border-radius": "50%",
+        "filter": "blur(4px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "div.zari-garment-wrap",
+      "rect": [
+        195,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "will-change": "transform",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "filter": "drop-shadow(rgba(43, 20, 20, 0.24) 0px 28px 22px)",
+        "position": "absolute",
+        "display": "block"
+      }
+    },
+    {
+      "el": "svg.garment-svg",
+      "rect": [
+        195,
+        135,
+        281,
+        574
+      ],
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, \"Inter Fallback\", Arial, sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "line-height": "24px",
+        "display": "block"
+      }
+    }
+  ]
+}

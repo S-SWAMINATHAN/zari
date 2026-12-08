@@ -1,0 +1,33 @@
+{
+  "url": "file:///D:/GOD/Zari%20Web%20App/.reanimate/stage2-functional-tests/fixture.html",
+  "out": "D:\\GOD\\Zari Web App\\.reanimate\\stage2-functional-tests\\virtual-b",
+  "viewport": {
+    "width": 640,
+    "height": 360
+  },
+  "scale": 1,
+  "fps": 30,
+  "rate": 1,
+  "trigger": "load",
+  "target": ".scene",
+  "selector": ".scene",
+  "clip": {
+    "x": 0,
+    "y": 0,
+    "width": 640,
+    "height": 360
+  },
+  "duration": 1800,
+  "preRoll": 250,
+  "waitBefore": 0,
+  "track": [
+    ".target"
+  ],
+  "clock": "virtual",
+  "seed": 23,
+  "rafHz": 60,
+  "gpu": "software",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "gl": false,
+  "capturedAt": "2026-12-05T12:29:49.818Z"
+}

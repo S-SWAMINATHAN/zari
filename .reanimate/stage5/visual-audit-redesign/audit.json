@@ -1,0 +1,362 @@
+[
+  {
+    "route": "/",
+    "viewport": "1920x1080",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1920,
+      "docHeight": 9831,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "1440x900",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1440,
+      "docHeight": 8956,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "1024x768",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1031,
+      "docHeight": 7725,
+      "overflow": true,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "768x1024",
+    "status": 200,
+    "metrics": {
+      "docWidth": 768,
+      "docHeight": 9592,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "430x932",
+    "status": 200,
+    "metrics": {
+      "docWidth": 430,
+      "docHeight": 9273,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "390x844",
+    "status": 200,
+    "metrics": {
+      "docWidth": 390,
+      "docHeight": 9067,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "360x640",
+    "status": 200,
+    "metrics": {
+      "docWidth": 360,
+      "docHeight": 8704,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "320x568",
+    "status": 200,
+    "metrics": {
+      "docWidth": 320,
+      "docHeight": 8699,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Clothing and fabric, considered together.",
+        "A closer look at the details.",
+        "Fabric in motion",
+        "The character is in the details.",
+        "From shade to shade.",
+        "A local address for a wider world of cloth.",
+        "Let’s talk about what you need.",
+        "A conversation starts here."
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1920x1080",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1920,
+      "docHeight": 2160,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1440x900",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1440,
+      "docHeight": 1800,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1024x768",
+    "status": 200,
+    "metrics": {
+      "docWidth": 1031,
+      "docHeight": 1536,
+      "overflow": true,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "768x1024",
+    "status": 200,
+    "metrics": {
+      "docWidth": 768,
+      "docHeight": 2304,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "430x932",
+    "status": 200,
+    "metrics": {
+      "docWidth": 430,
+      "docHeight": 2207,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "390x844",
+    "status": 200,
+    "metrics": {
+      "docWidth": 390,
+      "docHeight": 2122,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "360x640",
+    "status": 200,
+    "metrics": {
+      "docWidth": 360,
+      "docHeight": 2023,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "320x568",
+    "status": 200,
+    "metrics": {
+      "docWidth": 320,
+      "docHeight": 2066,
+      "overflow": false,
+      "canvases": 1,
+      "h1": [
+        "The quiet drama of fabric."
+      ],
+      "h2": [
+        "Fabric in motion"
+      ]
+    },
+    "errors": [],
+    "failed": []
+  }
+]

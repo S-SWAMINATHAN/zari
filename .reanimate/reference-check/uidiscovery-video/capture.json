@@ -1,0 +1,33 @@
+{
+  "url": "https://uidiscovery.com/motionsites/smoothie-slider",
+  "out": "D:\\GOD\\Zari Web App\\.reanimate\\reference-check\\uidiscovery-video",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "scale": 1,
+  "fps": 30,
+  "rate": 1,
+  "trigger": "click",
+  "target": "text=Video",
+  "selector": "body",
+  "clip": {
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 900
+  },
+  "duration": 3500,
+  "preRoll": 250,
+  "waitBefore": 0,
+  "track": [
+    "video",
+    "body"
+  ],
+  "clock": "real",
+  "seed": null,
+  "gpu": "software",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "gl": false,
+  "capturedAt": "2026-12-05T12:37:06.849Z"
+}

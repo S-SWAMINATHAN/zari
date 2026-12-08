@@ -1,0 +1,695 @@
+[
+  {
+    "route": "/",
+    "viewport": "1920x1080",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "docWidth": 1920,
+      "bodyWidth": 1920,
+      "docHeight": 1080,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 60,
+        "y": 31.1875,
+        "width": 1800,
+        "height": 60
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "1440x900",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "docHeight": 900,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 50,
+        "y": 26,
+        "width": 1340,
+        "height": 50
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "1024x768",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "docWidth": 1024,
+      "bodyWidth": 1024,
+      "docHeight": 768,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 35.546875,
+        "y": 18.484375,
+        "width": 952.90625,
+        "height": 35.546875
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 768
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "768x1024",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "docWidth": 768,
+      "bodyWidth": 768,
+      "docHeight": 1024,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 728,
+        "height": 26.65625
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 1024
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "430x932",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "docWidth": 430,
+      "bodyWidth": 430,
+      "docHeight": 932,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 390,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 932
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "390x844",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "docHeight": 844,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 350,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "360x640",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "docWidth": 360,
+      "bodyWidth": 360,
+      "docHeight": 640,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 320,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/",
+    "viewport": "320x568",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "docWidth": 320,
+      "bodyWidth": 320,
+      "docHeight": 568,
+      "horizontalOverflow": false,
+      "firstHeading": null,
+      "headingFont": null,
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 280,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 568
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": []
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1920x1080",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "docWidth": 1920,
+      "bodyWidth": 1920,
+      "docHeight": 2160,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 60,
+        "y": 31.1875,
+        "width": 1508,
+        "height": 60
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1628,
+        "height": 1080
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 1391,
+          "height": 1080,
+          "cssWidth": 1391,
+          "cssHeight": 1080
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1440x900",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "docWidth": 1440,
+      "bodyWidth": 1440,
+      "docHeight": 1800,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 50,
+        "y": 26,
+        "width": 1048,
+        "height": 50
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1148,
+        "height": 900
+      },
+      "loadedFonts": [
+        "Inter",
+        "Inter Fallback",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 1043,
+          "height": 900,
+          "cssWidth": 1043,
+          "cssHeight": 900
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "1024x768",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "docWidth": 1031,
+      "bodyWidth": 1031,
+      "docHeight": 1536,
+      "horizontalOverflow": true,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 35.546875,
+        "y": 18.484375,
+        "width": 660.90625,
+        "height": 35.546875
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 732,
+        "height": 768
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 741,
+          "height": 768,
+          "cssWidth": 741.390625,
+          "cssHeight": 768.390625
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "768x1024",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "docWidth": 768,
+      "bodyWidth": 768,
+      "docHeight": 2288,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 728,
+        "height": 26.65625
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 737.265625
+      },
+      "loadedFonts": [
+        "Inter",
+        "Inter Fallback",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond Fallback",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 768,
+          "height": 633,
+          "cssWidth": 768,
+          "cssHeight": 633.875
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "430x932",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "docWidth": 430,
+      "bodyWidth": 430,
+      "docHeight": 2192,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 390,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 671.03125
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 430,
+          "height": 576,
+          "cssWidth": 430,
+          "cssHeight": 576.828125
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "390x844",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "docHeight": 2107,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 350,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 640
+      },
+      "loadedFonts": [
+        "Inter",
+        "Inter Fallback",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 390,
+          "height": 522,
+          "cssWidth": 390,
+          "cssHeight": 522.265625
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "360x640",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "docWidth": 360,
+      "bodyWidth": 360,
+      "docHeight": 2007,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 320,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640
+      },
+      "loadedFonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 360,
+          "height": 395,
+          "cssWidth": 360,
+          "cssHeight": 395.796875
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  },
+  {
+    "route": "/animation-lab",
+    "viewport": "320x568",
+    "status": 200,
+    "metrics": {
+      "title": "ZARI — Elegance in Every Thread",
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "docWidth": 320,
+      "bodyWidth": 320,
+      "docHeight": 2049,
+      "horizontalOverflow": false,
+      "firstHeading": "Fabric in motion",
+      "headingFont": "\"Cormorant Garamond\", \"Cormorant Garamond Fallback\", Georgia, serif",
+      "navRect": {
+        "x": 20,
+        "y": 16,
+        "width": 280,
+        "height": 25
+      },
+      "stageRect": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 640
+      },
+      "loadedFonts": [
+        "Inter",
+        "Inter Fallback",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "Cormorant Garamond",
+        "__nextjs-Geist"
+      ],
+      "canvas": [
+        {
+          "width": 320,
+          "height": 351,
+          "cssWidth": 320,
+          "cssHeight": 351.15625
+        }
+      ]
+    },
+    "consoleErrors": [],
+    "failed": []
+  }
+]

@@ -1,0 +1,537 @@
+.zari-stage {
+  --stage-foreground: #fffaf2;
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 560px;
+  overflow: hidden;
+  background: var(--stage-color);
+  color: var(--stage-foreground);
+  touch-action: pan-y;
+  user-select: none;
+  isolation: isolate;
+}
+
+.zari-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  opacity: .075;
+  background:
+    repeating-linear-gradient(87deg, transparent 0 4px, rgb(255 255 255 / 7%) 4px 5px),
+    repeating-linear-gradient(4deg, transparent 0 7px, rgb(0 0 0 / 5%) 7px 8px);
+  mix-blend-mode: soft-light;
+}
+
+.zari-nav {
+  position: absolute;
+  z-index: 40;
+  top: clamp(18px, 3.2vh, 36px);
+  left: var(--gutter);
+  right: var(--gutter);
+  min-height: 50px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  pointer-events: none;
+}
+
+.zari-nav a,
+.zari-nav button,
+.zari-arrow,
+.zari-shop {
+  pointer-events: auto;
+}
+
+.zari-wordmark {
+  width: fit-content;
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: clamp(36px, 3.4vw, 52px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -.055em;
+  text-decoration: none;
+}
+
+.zari-links {
+  display: flex;
+  gap: clamp(18px, 2.5vw, 42px);
+  align-items: center;
+  justify-content: center;
+}
+
+.zari-links a,
+.zari-account a {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .11em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.zari-account {
+  display: flex;
+  justify-content: flex-end;
+  gap: clamp(12px, 1.8vw, 28px);
+}
+
+.zari-slide {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.zari-slide.is-active,
+.zari-slide.is-incoming {
+  visibility: visible;
+  opacity: 1;
+}
+
+.zari-slide.is-active { z-index: 2; }
+.zari-slide.is-incoming { z-index: 1; }
+
+.zari-word,
+.zari-word-parallax,
+.zari-shadow,
+.zari-shadow-parallax,
+.zari-garment-wrap,
+.zari-garment-parallax,
+.zari-textile-parallax,
+.zari-swatch {
+  position: absolute;
+  will-change: transform;
+}
+
+.zari-word-parallax {
+  z-index: 1;
+  top: 18.5%;
+  left: 50%;
+  width: 100%;
+  transform: translateX(-50%);
+}
+
+.zari-word {
+  width: 100%;
+  color: rgb(255 250 242 / 94%);
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: clamp(118px, 18.4vw, 330px);
+  font-weight: 500;
+  line-height: .76;
+  letter-spacing: -.065em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.zari-garment-parallax {
+  z-index: 5;
+  bottom: 4.5%;
+  left: 50%;
+  width: min(29vw, 430px);
+  height: min(72vh, 620px);
+  transform: translateX(-50%);
+}
+
+.zari-garment-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 28px 26px rgb(24 12 16 / 28%));
+}
+
+.garment-svg,
+.garment-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  overflow: visible;
+}
+
+.zari-shadow {
+  z-index: 3;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(28 16 16 / 34%), transparent);
+  filter: blur(5px);
+}
+
+.zari-shadow-main {
+  bottom: 17.5%;
+  left: 50%;
+  width: min(24vw, 350px);
+  height: 36px;
+  transform: translateX(-50%);
+}
+
+.zari-shadow-parallax {
+  z-index: 3;
+  bottom: 23%;
+  left: 20%;
+  width: 190px;
+  height: 28px;
+}
+
+.zari-shadow-left {
+  width: 190px;
+  height: 28px;
+}
+
+.zari-textile-parallax {
+  z-index: 6;
+  width: clamp(180px, 19vw, 330px);
+  filter: drop-shadow(0 22px 24px rgb(22 11 12 / 20%));
+}
+
+.zari-textile-left {
+  bottom: 9%;
+  left: -2.5%;
+  transform: rotate(-8deg);
+}
+
+.zari-textile-right {
+  top: 26%;
+  right: -1.5%;
+  width: clamp(150px, 16vw, 260px);
+  transform: rotate(7deg);
+}
+
+.zari-textile {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.zari-swatch {
+  z-index: 7;
+  width: 170px;
+  height: 230px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  background:
+    linear-gradient(128deg, rgb(255 255 255 / 14%), transparent 38%),
+    linear-gradient(170deg, rgb(255 255 255 / 8%), rgb(20 12 12 / 16%));
+  clip-path: polygon(18% 0, 90% 8%, 100% 88%, 16% 100%, 0 46%);
+  filter: blur(12px);
+  opacity: .48;
+}
+
+.zari-swatch-left {
+  bottom: -70px;
+  left: 17%;
+  transform: rotate(24deg);
+}
+
+.zari-swatch-right {
+  top: -55px;
+  right: 23%;
+  width: 130px;
+  height: 190px;
+  transform: rotate(-18deg);
+}
+
+.zari-caption {
+  position: absolute;
+  z-index: 12;
+  right: var(--gutter);
+  bottom: clamp(28px, 5.2vh, 58px);
+  display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-editorial), Georgia, serif;
+  text-align: right;
+}
+
+.zari-caption span:first-child {
+  font-size: clamp(24px, 2.2vw, 36px);
+  line-height: 1;
+}
+
+.zari-caption span:last-child {
+  margin-top: 7px;
+  font-family: var(--font-body), Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.zari-hero-copy {
+  position: absolute;
+  z-index: 14;
+  left: var(--gutter);
+  bottom: clamp(34px, 7vh, 78px);
+  max-width: 330px;
+}
+
+.zari-hero-copy h1 {
+  max-width: 8.5em;
+  margin: 0 0 12px;
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: clamp(38px, 4vw, 66px);
+  font-weight: 500;
+  line-height: .92;
+  letter-spacing: -.045em;
+}
+
+.zari-hero-copy p {
+  max-width: 25rem;
+  margin: 0 0 18px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.zari-hero-copy a {
+  display: inline-block;
+  padding: 10px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 72%);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.zari-tabs {
+  position: absolute;
+  z-index: 35;
+  bottom: clamp(28px, 4.5vh, 48px);
+  left: 50%;
+  display: flex;
+  gap: clamp(18px, 2.4vw, 38px);
+  align-items: center;
+  transform: translateX(-50%);
+}
+
+.zari-tabs button {
+  position: relative;
+  border: 0;
+  padding: 8px 0;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+
+.zari-tabs button::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transition: transform var(--duration-quick) var(--ease-enter);
+  transform-origin: left;
+}
+
+.zari-tabs button.active::after { transform: scaleX(1); }
+
+.zari-arrow,
+.zari-shop,
+.lab-transport {
+  position: absolute;
+  z-index: 42;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.zari-arrow {
+  top: 50%;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 42%);
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.zari-arrow svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.4;
+}
+
+.zari-arrow-left { left: var(--gutter); }
+.zari-arrow-right { right: var(--gutter); }
+
+.zari-shop { display: none; }
+.lab-transport {
+  right: var(--gutter);
+  bottom: 92px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 50%;
+}
+
+.zari-transition-state {
+  position: absolute;
+  z-index: 50;
+  pointer-events: none;
+}
+
+@media (max-width: 980px) {
+  .zari-nav {
+    grid-template-columns: 1fr auto;
+  }
+
+  .zari-links {
+    display: none;
+  }
+
+  .zari-account {
+    grid-column: 2;
+  }
+
+  .zari-word-parallax {
+    top: 23%;
+  }
+
+  .zari-word {
+    font-size: clamp(100px, 19vw, 190px);
+  }
+
+  .zari-garment-parallax {
+    bottom: 14%;
+    width: min(42vw, 390px);
+    height: min(64vh, 560px);
+  }
+
+  .zari-hero-copy {
+    bottom: 78px;
+  }
+
+  .zari-tabs {
+    right: var(--gutter);
+    bottom: 28px;
+    left: auto;
+    transform: none;
+  }
+
+  .zari-arrow {
+    top: auto;
+    bottom: 28px;
+  }
+
+  .zari-arrow-left { left: var(--gutter); }
+  .zari-arrow-right { right: var(--gutter); }
+}
+
+@media (max-width: 700px) {
+  .zari-stage {
+    min-height: 620px;
+  }
+
+  .zari-nav {
+    top: 14px;
+  }
+
+  .zari-wordmark {
+    font-size: 34px;
+  }
+
+  .zari-account a:first-child {
+    display: none;
+  }
+
+  .zari-account a {
+    font-size: 10px;
+  }
+
+  .zari-word-parallax {
+    top: 27%;
+  }
+
+  .zari-word {
+    font-size: clamp(68px, 23vw, 112px);
+  }
+
+  .zari-garment-parallax {
+    bottom: 18%;
+    width: min(68vw, 330px);
+    height: min(56vh, 470px);
+  }
+
+  .zari-textile-left {
+    bottom: 22%;
+    left: -18%;
+    width: 180px;
+  }
+
+  .zari-textile-right {
+    top: 31%;
+    right: -14%;
+    width: 155px;
+  }
+
+  .zari-shadow-main {
+    bottom: 21%;
+  }
+
+  .zari-hero-copy {
+    bottom: 18%;
+    left: 20px;
+    max-width: 210px;
+  }
+
+  .zari-hero-copy h1 {
+    font-size: 38px;
+  }
+
+  .zari-hero-copy p {
+    display: none;
+  }
+
+  .zari-hero-copy a {
+    margin-top: 4px;
+    font-size: 9px;
+  }
+
+  .zari-tabs {
+    right: auto;
+    bottom: 72px;
+    left: 50%;
+    width: max-content;
+    max-width: calc(100% - 40px);
+    gap: 18px;
+    overflow: hidden;
+    transform: translateX(-50%);
+  }
+
+  .zari-tabs button {
+    font-size: 10px;
+  }
+
+  .zari-arrow {
+    bottom: 12px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .zari-arrow-left { left: 20px; }
+  .zari-arrow-right { right: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zari-fabric,
+  .zari-swatch,
+  .zari-word,
+  .zari-tabs button::after {
+    animation: none;
+    transition: none;
+  }
+
+  .zari-word-parallax,
+  .zari-garment-parallax,
+  .zari-shadow-parallax,
+  .zari-textile-parallax {
+    will-change: auto;
+  }
+}
